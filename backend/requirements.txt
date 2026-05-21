@@ -1,0 +1,10 @@
+﻿fastapi==0.99.1
+uvicorn[standard]==0.29.0
+python-dotenv==1.0.1
+google-generativeai==0.4.1
+httpx==0.27.0
+tldextract==5.1.1
+python-whois==0.8.0
+pydantic[email]==1.10.15
+email-validator==2.1.1
+rich==13.7.1

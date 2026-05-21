@@ -1,0 +1,53 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cybersecurity Agents</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <p class="eyebrow" id="agentBadge">Agent 01</p>
+        <h1 id="pageTitle">PhishGuard</h1>
+        <p id="pageSubtitle">Real-time phishing triage for URLs and emails.</p>
+      </header>
+
+      <section class="card">
+        <div class="row">
+          <div>
+            <label for="agentType">Choose Agent</label>
+            <select id="agentType">
+              <option value="phishguard">Agent 01 - PhishGuard</option>
+              <option value="vulnscan">Agent 02 - VulnScan</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="inputType">Input Type</label>
+            <select id="inputType">
+              <option value="url">URL</option>
+              <option value="email">Email</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="payload" id="payloadLabel">Paste URL or raw email</label>
+        <textarea id="payload" rows="8" placeholder="https://example.com/login"></textarea>
+        <p class="hint" id="payloadHint">Tip: include the full target URL for best results.</p>
+
+        <button id="scanBtn">Run Agent Scan</button>
+        <p id="status" role="status"></p>
+      </section>
+
+      <section id="results" class="card hidden">
+        <h2 id="resultsTitle">Scan Result</h2>
+        <div id="verdict"></div>
+        <h3 id="findingsTitle">Detection Breakdown</h3>
+        <ul id="detections"></ul>
+      </section>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
